@@ -4,7 +4,11 @@ Aplikasi Android untuk memantau kualitas air depot: pH, TDS, dan kekeruhan dari 
 
 ## Unduh
 
-Buka halaman [Releases](https://github.com/01Z43X/whitcor-app/releases/latest), lalu pilih berkas sesuai HP:
+Pindai kode ini dengan kamera HP:
+
+![Kode QR unduh WHITCOR](qr-unduh.png)
+
+Atau buka halaman [Releases](https://github.com/01Z43X/whitcor-app/releases/latest), lalu pilih berkas sesuai HP:
 
 - `whitcor-1.0.0-arm64-v8a.apk` untuk HP Android 64-bit, hampir semua HP 2018 ke atas
 - `whitcor-1.0.0-armeabi-v7a.apk` untuk HP Android 32-bit
